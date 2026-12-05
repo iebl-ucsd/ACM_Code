@@ -1,0 +1,22 @@
+ACM Figure 3 - code package
+
+Panels D and E only. Panels A, B and C have no generating code in this project;
+see Readme_Figure3.md section 5.
+
+INCOMPLETE AS SHIPPED. Five acmneuron modules are imported by these scripts and are
+not archived in this project: __init__.py, stimuli.py, measure.py, loader.py,
+fields.py. Add them before the package will run.
+
+file                                 bytes  sha256-16
+05_scurve_tau_ratios.ipynb           16993  94067e46830497cc
+AXNODE.mod                            3577  74b87dc21820f932
+MOTONEURON.mod                        2963  5253c96ae4bd037b
+acmneuron/geom.py                     6292  9f5016fe667b912a
+acmneuron/models.py                  26030  0ba4190cda387c02
+scurve_panels.py                      5808  ccbb7d3a007e78c7
+scurve_response.py                    8326  ca04ee7c2cd2b6e6
+scurve_tau_ratios.py                  8416  4f3a4800e8c4947c
+vecevent.mod                          2628  98da13ca6bc9a7ae
+
+Compile the mechanisms with nrnivmodl before running either script.
+No data files: both panels are generated from the model.
